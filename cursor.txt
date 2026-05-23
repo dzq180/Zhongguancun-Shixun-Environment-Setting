@@ -1,0 +1,8 @@
+与梯子类似方法
+chmod +x cursor.AppImage
+./cursor.AppImage --appimage-extract
+cd squashfs-root
+./AppRun --no-sandbox
+
+账号：邮箱
+密码：无大写有.

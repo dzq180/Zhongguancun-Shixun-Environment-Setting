@@ -1,0 +1,11 @@
+方案一：github下载链接：Release v0.8.92 · chen08209/FlClash
+1. 到上面文件的存放位置打开终端
+2. 解压：chmod +x FlClash-0.8.92-linux-amd64.AppImage
+./FlClash-0.8.92-linux-amd64.AppImage --appimage-extract
+3. 进入文件及并运行：
+cd squashfs-root
+./AppRun
+这个命令应该是会一直占用终端窗口，不能关掉
+
+代理配置：点击添加配置，输入url：https://47.112.97.173:5000/api/v1/client/subscribe?token=799f8cd015b7b3c783af951902304012
+记得开启右下角启动以及系统代理。

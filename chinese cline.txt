@@ -1,0 +1,7 @@
+提供商：openai compatible
+基础url：https://once.novai.su/v1
+api：sk-k3s13xb3zrxMYskCFoaqMdTwa6DKvgeR0OagpJbII3MsxAOD
+模型：模型广场自己复制
+
+账号：邮箱
+密码：没有大写有.

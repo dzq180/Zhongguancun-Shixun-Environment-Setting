@@ -1,0 +1,22 @@
+https://zhuanlan.zhihu.com/p/2029659525796381648
+Claude Code for VSCode插件
+中转站网址：https://linoapi.com.cn/console/topup
+中转站账号：邮箱
+密码：没有大写有.
+
+ctrl+shift+P后，在setting.json中添加：
+"claudeCode.preferredLocation": "panel",
+    "claudeCode.environmentVariables": [
+        {
+            "name": "ANTHROPIC_AUTH_TOKEN",
+            "value": "sk-OAJ1tF1rbvdhwAiFO5mcgBf195gm17FiSjgz9uE7ppfu1fxk"
+        },
+        {
+            "name": "ANTHROPIC_BASE_URL",
+            "value": "https://linoapi.com"
+        },
+        {
+            "name": "ANTHROPIC_MODEL",
+            "value": "claude-opus-4-6"
+        }
+    ]
